@@ -80,7 +80,7 @@ sift_packages:
   - hexedit
   - htop
   - hydra
-  - hydra-gtk
+  # - hydra-gtk
   - ipython3
   - jq
   - kdiff3
